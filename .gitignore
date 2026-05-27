@@ -1,0 +1,26 @@
+# Unreal Engine - Generated
+Binaries/
+Intermediate/
+Saved/
+Build/
+DerivedDataCache/
+*.xcodeproj
+*.xcworkspace
+
+# VS Code / IDE
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln.docstates
+
+# Content (binary assets)
+Content/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# UE plugins (local)
+Plugins/
